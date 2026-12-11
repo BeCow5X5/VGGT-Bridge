@@ -75,10 +75,11 @@ We thank the authors for releasing their code.
 If you find our work useful in your research, please consider citing:
 
 ```
-@article{choi2026vggt,
+@inproceedings{choi2026vggt,
   title={VGGT-Bridge: Beyond Sequential Pose Graphs via Coarse-Stride Skip Edges},
   author={Choi, Sungjae and Bae, Hanna and Baek, Sunghyun and Kim, Junmo},
-  journal={arXiv preprint arXiv:2610.06594},
+  booktitle={Proceedings of the Asian Conference on Computer Vision},
+  pages={677--694},
   year={2026}
 }
 ```
